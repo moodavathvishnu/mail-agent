@@ -1,0 +1,15 @@
+# Secrets & local state
+.env
+gmail_token.json
+users.json
+seen_emails.json
+offer_alerts.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend
+web/node_modules/
+web/dist/

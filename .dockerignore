@@ -1,0 +1,10 @@
+.env
+.git/
+__pycache__/
+*.pyc
+*.log
+seen_emails.json
+users.json
+gmail_token.json
+web/node_modules/
+web/dist/

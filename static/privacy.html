@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — MailSaathi</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: rgba(28, 28, 30, 0.72);
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f5f5f7;
+      --sub: #a1a1a6;
+      --muted: #86868b;
+      --green: #30d158;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(900px 460px at 50% -12%, rgba(10, 132, 255, 0.14), transparent 62%),
+        var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 20px 20px 64px; }
+    .nav {
+      position: sticky; top: 14px; z-index: 20;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      padding: 12px 18px; margin-bottom: 36px;
+      background: rgba(28, 28, 30, 0.76);
+      backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+      border: 1px solid var(--border); border-radius: 980px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; color: var(--text); text-decoration: none; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px rgba(48,209,88,0.75); }
+    .nav-links { display: flex; align-items: center; gap: 16px; font-size: 0.88rem; }
+    .nav-links a { color: var(--sub); text-decoration: none; transition: color 0.15s ease; }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); }
+    .card {
+      background: var(--surface);
+      backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+      border: 1px solid var(--border); border-radius: 24px; padding: 34px 30px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: -0.025em; }
+    h2 { margin: 24px 0 8px; font-size: 1.08rem; color: var(--text); }
+    p, li { color: var(--sub); line-height: 1.65; font-size: 0.95rem; }
+    ul { padding-left: 20px; }
+    .muted { color: var(--muted); font-size: 0.86rem; margin-bottom: 20px; }
+    code { background: rgba(255,255,255,0.08); color: var(--text); padding: 2px 6px; border-radius: 6px; }
+    a { color: #64d2ff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="/"><span class="dot"></span> MailSaathi</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a class="active" href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </div>
+    </nav>
+    <main class="card">
+      <h1>Privacy Policy</h1>
+      <div class="muted">Last updated: November 28, 2026</div>
+      <p>MailSaathi helps you receive instant Telegram alerts when job-related emails (offer letters, application confirmations, interviews, and status updates) arrive in your Gmail inbox.</p>
+      <h2>1. Google Data We Access</h2>
+      <p>When you connect Gmail, MailSaathi requests read-only access (<code>https://www.googleapis.com/auth/gmail.readonly</code>) solely to scan incoming emails for job-related updates and offer letters.</p>
+      <h2>2. What We Store vs. What We Never Store</h2>
+      <ul>
+        <li><strong>Stored:</strong> Your Gmail address, OAuth tokens (to poll on your behalf), Telegram chat ID, and message IDs already checked so we do not send duplicate alerts.</li>
+        <li><strong>Never stored:</strong> Email bodies, PDF attachments, or contacts are processed transiently in memory and never saved to disk or shared with third parties.</li>
+      </ul>
+      <h2>3. Google API Limited Use</h2>
+      <p>MailSaathi's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+      <h2>4. Revoking Access &amp; Deleting Data</h2>
+      <p>You can disconnect and delete your stored token anytime by clicking <strong>Disconnect</strong> on the dashboard, sending <code>/disconnect</code> in Telegram, or revoking access in <a href="https://myaccount.google.com/permissions" target="_blank" rel="noreferrer">Google Account Permissions</a>.</p>
+    </main>
+  </div>
+</body>
+</html>

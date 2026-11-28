@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Terms of Service — MailSaathi</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: rgba(28, 28, 30, 0.72);
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f5f5f7;
+      --sub: #a1a1a6;
+      --muted: #86868b;
+      --green: #30d158;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(900px 460px at 50% -12%, rgba(10, 132, 255, 0.14), transparent 62%),
+        var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 20px 20px 64px; }
+    .nav {
+      position: sticky; top: 14px; z-index: 20;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      padding: 12px 18px; margin-bottom: 36px;
+      background: rgba(28, 28, 30, 0.76);
+      backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+      border: 1px solid var(--border); border-radius: 980px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 9px; font-weight: 600; color: var(--text); text-decoration: none; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px rgba(48,209,88,0.75); }
+    .nav-links { display: flex; align-items: center; gap: 16px; font-size: 0.88rem; }
+    .nav-links a { color: var(--sub); text-decoration: none; transition: color 0.15s ease; }
+    .nav-links a:hover, .nav-links a.active { color: var(--text); }
+    .card {
+      background: var(--surface);
+      backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+      border: 1px solid var(--border); border-radius: 24px; padding: 34px 30px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: -0.025em; }
+    h2 { margin: 24px 0 8px; font-size: 1.08rem; color: var(--text); }
+    p, li { color: var(--sub); line-height: 1.65; font-size: 0.95rem; }
+    ul { padding-left: 20px; }
+    .muted { color: var(--muted); font-size: 0.86rem; margin-bottom: 20px; }
+    code { background: rgba(255,255,255,0.08); color: var(--text); padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="/"><span class="dot"></span> MailSaathi</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/privacy">Privacy</a>
+        <a class="active" href="/terms">Terms</a>
+      </div>
+    </nav>
+    <main class="card">
+      <h1>Terms of Service</h1>
+      <div class="muted">Last updated: November 28, 2026</div>
+      <p>By connecting your Gmail or Telegram account to MailSaathi, you agree to these Terms of Service.</p>
+      <h2>1. Service Description</h2>
+      <p>MailSaathi is an automated notification tool that scans your authorized Gmail inbox in read-only mode and forwards job-related alerts (offer letters, application confirmations, and interview updates) to your linked Telegram chat.</p>
+      <h2>2. User Responsibilities</h2>
+      <ul>
+        <li>You may only connect Gmail and Telegram accounts that you own or are authorized to use.</li>
+        <li>You agree not to abuse, overload, or attempt unauthorized access to the service or other users' sessions.</li>
+      </ul>
+      <h2>3. Accuracy &amp; Availability</h2>
+      <p>Offer detection uses automated heuristics and AI classification and is provided on an "as-is" and "best-effort" basis. Always check your actual Gmail inbox directly for time-sensitive offers.</p>
+      <h2>4. Termination</h2>
+      <p>You may stop using the service and remove your credentials at any time using <code>/disconnect</code> or the web dashboard.</p>
+    </main>
+  </div>
+</body>
+</html>
